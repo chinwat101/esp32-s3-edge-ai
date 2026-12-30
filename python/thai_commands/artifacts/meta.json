@@ -1,0 +1,52 @@
+{
+  "labels": [
+    "forward",
+    "backward",
+    "left",
+    "right",
+    "stop",
+    "_silence_",
+    "_unknown_"
+  ],
+  "thai": {
+    "forward": "เดินหน้า",
+    "backward": "ถอยหลัง",
+    "left": "เลี้ยวซ้าย",
+    "right": "เลี้ยวขวา",
+    "stop": "หยุด",
+    "_silence_": "(เงียบ)",
+    "_unknown_": "(คำอื่น)"
+  },
+  "split": "random",
+  "int8_bytes": 19088,
+  "test_files": [
+    "forward\\s01_me_pc_0021.wav",
+    "forward\\s01_me_pc_0016.wav",
+    "forward\\s01_me_pc_0007.wav",
+    "forward\\s01_me_pc_0001.wav",
+    "backward\\s01_me_pc_0025.wav",
+    "backward\\s01_me_pc_0006.wav",
+    "backward\\s01_me_pc_0027.wav",
+    "backward\\s01_me_pc_0029.wav",
+    "left\\s01_me_pc_0011.wav",
+    "left\\s01_me_pc_0013.wav",
+    "left\\s01_me_pc_0022.wav",
+    "left\\s01_me_pc_0014.wav",
+    "right\\s01_me_pc_0004.wav",
+    "right\\s01_me_pc_0015.wav",
+    "right\\s01_me_pc_0029.wav",
+    "right\\s01_me_pc_0011.wav",
+    "stop\\s01_me_pc_0003.wav",
+    "stop\\s01_me_pc_0022.wav",
+    "stop\\s01_me_pc_0023.wav",
+    "stop\\s01_me_pc_0027.wav",
+    "_silence_\\s01_me_pc_0026.wav",
+    "_silence_\\s01_me_pc_0014.wav",
+    "_silence_\\s01_me_pc_0006.wav",
+    "_silence_\\s01_me_pc_0003.wav",
+    "_unknown_\\s01_me_pc_0001.wav",
+    "_unknown_\\s01_me_pc_0000.wav",
+    "_unknown_\\s01_me_pc_0007.wav",
+    "_unknown_\\s01_me_pc_0012.wav"
+  ]
+}

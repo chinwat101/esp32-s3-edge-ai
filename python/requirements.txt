@@ -1,0 +1,10 @@
+# Week 08 Python labs (Python 3.10-3.13). Install in a virtual environment:
+#   python -m venv .venv && source .venv/bin/activate    (Windows: .venv\Scripts\activate)
+#   pip install -r requirements.txt
+numpy>=1.26
+tensorflow>=2.16          # training + TFLite conversion (Colab already has it)
+ai-edge-litert>=1.2       # optional fast TFLite interpreter; scripts fall back to tf.lite
+pyserial>=3.5             # board commands: check-board, collect-board, live-board, *-imu
+scipy>=1.10               # optional: better resampling if a board streams at a rate other than 16 kHz
+sounddevice>=0.4.6        # collect-pc, live-pc (computer microphone)
+esptool>=4.7              # robotos flash-firmware (required by the robotos_edge wheel)
